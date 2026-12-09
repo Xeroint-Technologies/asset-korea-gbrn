@@ -1,1 +1,160 @@
-
+},
+        {
+          "id": "5",
+          "question": "Apa arti kata 회사?",
+          "image": null,
+          "options": [
+            "Perusahaan",
+            "Restoran",
+            "Stasiun",
+            "Perpustakaan"
+          ],
+          "answer": 0,
+          "explanation": "회사 berarti perusahaan.",
+          "reference": "회사"
+        },
+        {
+          "id": "6",
+          "question": "Apa arti pertanyaan 무엇을 합니까?",
+          "image": null,
+          "options": [
+            "Di mana rumah Anda?",
+            "Siapa nama Anda?",
+            "Apa yang sedang Anda lakukan?",
+            "Kapan Anda datang?"
+          ],
+          "answer": 2,
+          "explanation": "무엇을 합니까? berarti apa yang dilakukan?",
+          "reference": "무엇을 합니까?"
+        },
+        {
+          "id": "7",
+          "question": "Apa arti kalimat tersebut?",
+          "image": null,
+          "options": [
+            "Saya orang Korea.",
+            "Saya orang Indonesia.",
+            "Saya bekerja di Korea.",
+            "Saya belajar bahasa Jepang."
+          ],
+          "answer": 1,
+          "explanation": "인도네시아 사람 berarti orang Indonesia.",
+          "reference": "저는 인도네시아 사람입니다."
+        },
+        {
+          "id": "8",
+          "question": "Hari apakah 오늘?",
+          "image": null,
+          "options": [
+            "Kemarin",
+            "Besok",
+            "Hari ini",
+            "Minggu depan"
+          ],
+          "answer": 2,
+          "explanation": "오늘 berarti hari ini.",
+          "reference": "오늘은 월요일입니다."
+        },
+        {
+          "id": "9",
+          "question": "Apa arti 내일?",
+          "image": null,
+          "options": [
+            "Kemarin",
+            "Hari ini",
+            "Besok",
+            "Minggu lalu"
+          ],
+          "answer": 2,
+          "explanation": "내일 berarti besok.",
+          "reference": "내일"
+        },
+        {
+          "id": "10",
+          "question": "Apa arti 어제?",
+          "image": null,
+          "options": [
+            "Besok",
+            "Kemarin",
+            "Sekarang",
+            "Nanti"
+          ],
+          "answer": 1,
+          "explanation": "어제 berarti kemarin.",
+          "reference": "어제"
+        },
+        {
+          "id": "11",
+          "question": "Apa arti kata 일하다?",
+          "image": null,
+          "options": [
+            "Belajar",
+            "Makan",
+            "Bekerja",
+            "Berjalan"
+          ],
+          "answer": 2,
+          "explanation": "일하다 berarti bekerja.",
+          "reference": "일하다"
+        },
+        {
+          "id": "12",
+          "question": "Apa arti kata 먹다?",
+          "image": null,
+          "options": [
+            "Minum",
+            "Makan",
+            "Tidur",
+            "Membaca"
+          ],
+          "answer": 1,
+          "explanation": "먹다 berarti makan.",
+          "reference": "먹다"
+        },
+        {
+          "id": "13",
+          "question": "Apa arti kata 마시다?",
+          "image": null,
+          "options": [
+            "Menulis",
+            "Membeli",
+            "Minum",
+            "Mendengar"
+          ],
+          "answer": 2,
+          "explanation": "마시다 berarti minum.",
+          "reference": "마시다"
+        },
+        {
+          "id": "14",
+          "question": "Ke manakah seseorang pergi untuk berobat?",
+          "image": null,
+          "options": [
+            "학교",
+            "병원",
+            "시장",
+            "공원"
+          ],
+          "answer": 1,
+          "explanation": "병원 berarti rumah sakit.",
+          "reference": "병원"
+        },
+        {
+          "id": "15",
+          "question": "Apa arti kata 시장?",
+          "image": null,
+          "options": [
+            "Pasar",
+            "Pabrik",
+            "Kantor",
+            "Bandara"
+          ],
+          "answer": 0,
+          "explanation": "시장 berarti pasar.",
+          "reference": "시장"
+        },
+        {
+          "id": "16",
+          "question": "Apa maksud instruksi tersebut?",
+          "image": null,
+          "options": [
