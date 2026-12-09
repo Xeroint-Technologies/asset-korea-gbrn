@@ -1,4 +1,68 @@
-},
+{
+  "version": 1,
+  "title": "UBT EPS-TOPIK",
+  "sets": [
+    {
+      "id": "set-1",
+      "title": "UBT Set 1 - Contoh Latihan",
+      "durationMinutes": 30,
+      "questions": [
+        {
+          "id": "1",
+          "question": "Apa arti salam 안녕하세요?",
+          "image": null,
+          "options": [
+            "Selamat tinggal",
+            "Halo / apa kabar",
+            "Terima kasih",
+            "Maaf"
+          ],
+          "answer": 1,
+          "explanation": "안녕하세요 adalah salam sopan untuk menyapa.",
+          "reference": "안녕하세요?"
+        },
+        {
+          "id": "2",
+          "question": "Apa arti 감사합니다?",
+          "image": null,
+          "options": [
+            "Maaf",
+            "Sampai jumpa",
+            "Terima kasih",
+            "Permisi"
+          ],
+          "answer": 2,
+          "explanation": "감사합니다 berarti terima kasih.",
+          "reference": "감사합니다."
+        },
+        {
+          "id": "3",
+          "question": "Apa arti kata 물?",
+          "image": null,
+          "options": [
+            "Air",
+            "Nasi",
+            "Api",
+            "Angin"
+          ],
+          "answer": 0,
+          "explanation": "물 berarti air.",
+          "reference": "물"
+        },
+        {
+          "id": "4",
+          "question": "Apa arti kata 학교?",
+          "image": null,
+          "options": [
+            "Rumah sakit",
+            "Sekolah",
+            "Pasar",
+            "Kantor"
+          ],
+          "answer": 1,
+          "explanation": "학교 berarti sekolah.",
+          "reference": "학교"
+        },
         {
           "id": "5",
           "question": "Apa arti kata 회사?",
@@ -158,3 +222,72 @@
           "question": "Apa maksud instruksi tersebut?",
           "image": null,
           "options": [
+            "Lepaskan sepatu.",
+            "Pakai helm keselamatan.",
+            "Jangan bekerja.",
+            "Buka pintu."
+          ],
+          "answer": 1,
+          "explanation": "안전모는 helm keselamatan; 쓰세요 adalah bentuk perintah sopan.",
+          "reference": "안전모를 쓰세요."
+        },
+        {
+          "id": "17",
+          "question": "Apa arti 위험?",
+          "image": null,
+          "options": [
+            "Aman",
+            "Cepat",
+            "Bahaya",
+            "Bersih"
+          ],
+          "answer": 2,
+          "explanation": "위험 berarti bahaya.",
+          "reference": "위험"
+        },
+        {
+          "id": "18",
+          "question": "Apa arti instruksi 천천히 하세요?",
+          "image": null,
+          "options": [
+            "Lakukan dengan cepat.",
+            "Lakukan dengan perlahan.",
+            "Berhenti sekarang.",
+            "Datang besok."
+          ],
+          "answer": 1,
+          "explanation": "천천히 berarti perlahan; 하세요 adalah perintah sopan.",
+          "reference": "천천히 하세요."
+        },
+        {
+          "id": "19",
+          "question": "Apa arti pertanyaan 몇 시입니까?",
+          "image": null,
+          "options": [
+            "Hari apa sekarang?",
+            "Jam berapa sekarang?",
+            "Berapa harganya?",
+            "Di mana tempatnya?"
+          ],
+          "answer": 1,
+          "explanation": "몇 시입니까? digunakan untuk menanyakan waktu/jam.",
+          "reference": "몇 시입니까?"
+        },
+        {
+          "id": "20",
+          "question": "Apa arti 쉬는 시간?",
+          "image": null,
+          "options": [
+            "Jam kerja",
+            "Waktu istirahat",
+            "Waktu makan malam",
+            "Waktu pulang"
+          ],
+          "answer": 1,
+          "explanation": "쉬는 시간 berarti waktu istirahat.",
+          "reference": "쉬는 시간"
+        }
+      ]
+    }
+  ]
+}
